@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-07T10:14:32",
+ "quando": "2026-12-07T10:19:40",
  "google": "ok",
  "cloudflare": "erro: HTTP 404: {\"result\":null,\"success\":false,\"errors\":[{\"code\":7003,\"message\":\"Could not route to /client/v4/accounts/<conta>/ai/models/search, perhaps your object identifier is invalid?\"}],\"messages\":[]}",
  "instagram": "faltando"
